@@ -1,0 +1,4 @@
+# The workbooks and the logo are stored byte for byte, so that their SHA-256 sums stay valid.
+*.xlsx binary
+*.ods  binary
+*.png  binary
