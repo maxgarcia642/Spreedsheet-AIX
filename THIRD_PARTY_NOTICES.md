@@ -20,7 +20,7 @@ Source: <https://github.com/cjhutto/vaderSentiment>. MIT licence.
 
 ### llama2.c: the weights and word pieces of the stories260K model (sheets LanguageModel, LMWeights)
 
-Source: <https://github.com/karpathy/llama2.c>. MIT licence. The weights are stored as whole numbers with a scale per block; the story the model writes was compared with the original for nine openings, and seven came out the same.
+Source: <https://github.com/karpathy/llama2.c>. MIT licence; the copyright line is copied as it stands in its LICENSE file, first name only. The weights are stored as whole numbers with a scale per block; the story the model writes was compared with the original for nine openings, and seven came out the same.
 
 > Copyright (c) 2023 Andrej
 >
