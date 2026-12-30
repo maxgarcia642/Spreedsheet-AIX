@@ -12,8 +12,8 @@ AIX is one workbook built from ordinary formulas. It has no macros, no scripts a
 | | |
 | --- | --- |
 | **Download** | [AIX.xlsx](AIX.xlsx) for Excel and Google Sheets · [AIX.ods](AIX.ods) for LibreOffice |
-| **Version** | 2.0, portable edition, 28 December 2026 |
-| **Size** | 63 sheets, 256,914 formulas, 111 different functions |
+| **Version** | 2.0, portable edition, 29 December 2026 |
+| **Size** | 63 sheets, 289,105 formulas, 111 different functions |
 | **Self-check** | 819 checks inside the file. All pass in Excel, LibreOffice and Google Sheets. |
 | **Licence** | MIT |
 
@@ -25,7 +25,7 @@ AIX is one workbook built from ordinary formulas. It has no macros, no scripts a
 
 1. Open the file. For Google Sheets, choose *File > Import > Upload*.
 2. On the **Ask** sheet, type a question in the yellow cell. The answer, a table and the way the question was read appear below it.
-3. To use your own data, clear columns A to J of the **Data** sheet from row 5 down, then paste your rows there (room for 2,000 records): a date, four names, five numbers. Rename the headings freely. Dashboard, Insights, Explore, Forecast and Ask follow by themselves, and say so in red if sample rows are left below yours.
+3. To use your own data, clear columns A to J of the **Data** sheet from row 5 down, then paste your rows there (room for 2,000 records): a date, four names (as many different ones as you like), five numbers. Rename the headings freely. Dashboard, Insights, Explore, Forecast and Ask follow by themselves, and say so in red if sample rows are left below yours or if there are more records than fit.
 4. Yellow cells are yours to type in. Pale cells are formulas. The small logo at the top left of every sheet brings you back to **Home**.
 
 Questions that were tested in all three apps:
@@ -59,13 +59,13 @@ Every result is worked out by formulas you can click on and read. The language m
 
 ## Where it runs
 
-Tested with this version on 28 December 2026:
+Tested with this version on 29 December 2026:
 
 | App | Tested | Result | Good to know |
 | --- | --- | --- | --- |
-| Microsoft Excel | Excel for Microsoft 365 on Windows (16.0.20625) | 819 of 819 checks pass. 508 of 508 test questions answered as expected; 379 of them again in an Excel that writes a decimal comma. | Opens with every result in place and recalculates in about three seconds. AIX.ods opens there too and passes the same checks, but AIX.xlsx looks better: from an .ods, Excel leaves out the small logos. |
-| LibreOffice Calc | LibreOffice 24.2.8 in its browser build (ZetaOffice) | 819 of 819 checks pass, on opening and after five full recalculations. 508 of 508 test questions answered as expected. | Shows the results stored in the file at once. AIX.ods is AIX.xlsx saved by LibreOffice itself, with two repairs so that Excel opens it too, and two so that its charts look right there. |
-| Google Sheets | The .xlsx imported into Google Sheets | 819 of 819 checks pass. Six test questions and a follow-up answered as expected. | Works everything out again after the import: most sheets within a minute, the language model in 3 to 30 minutes (it moves on only while the sheet is in use). Until then its six checks are set aside. |
+| Microsoft Excel | Excel for Microsoft 365 on Windows (16.0.20625) | 819 of 819 checks pass. 508 of 508 test questions answered as expected; 379 of them again in an Excel that writes a decimal comma. With other data in place of the sample (up to 120 names in a column, empty cells, codes as names), 1,703 of 1,703 results are right. | Opens with every result in place and recalculates in about three seconds. AIX.ods opens there too and passes the same checks, but AIX.xlsx looks better: from an .ods, Excel leaves out the small logos. |
+| LibreOffice Calc | LibreOffice 24.2.8 in its browser build (ZetaOffice) | 819 of 819 checks pass, on opening and after five full recalculations. 508 of 508 test questions answered as expected. With the same other data as in Excel, 1,703 of 1,703 results are right. | Shows the results stored in the file at once. AIX.ods is AIX.xlsx saved by LibreOffice itself, with two repairs so that Excel opens it too, and two so that its charts look right there. |
+| Google Sheets | The .xlsx imported into Google Sheets | 819 of 819 checks pass. Six test questions and a follow-up answered as expected. With other data (1,500 records, up to 120 names in a column) every check that applies passes as well. | Works everything out again after the import: most sheets within a minute, the language model in 3 to 30 minutes (it moves on only while the sheet is in use). Until then its six checks are set aside. |
 | ONLYOFFICE | Only its calculation engine (ONLYOFFICE Docs 9.4.0 and 10.0.0), without the app around it | 9.4.0: 819 of 819 checks pass when everything is worked out from nothing. 10.0.0: the same, but only after six full recalculations. | Shows the stored results on opening. Version 10.0.0 has a [known fault](https://github.com/ONLYOFFICE/DocumentServer/issues/4037), which its makers have repaired for a coming version: after a change, counts and sums with conditions still use the values from before. Ask and the sheets that read Data notice it and ask for F9. On the other sheets, press F9 until nothing changes any more. |
 
 Not tested here, only compared with the app's own documentation:
@@ -76,7 +76,7 @@ Not tested here, only compared with the app's own documentation:
 | Gnumeric | All functions found in the manual of version 1.12, except COUNTBLANK and FIXED, whose pages could not be read. | Links made by a formula (Research, MailMerge) may show as plain text. Save your work as .ods. |
 | Zoho Sheet | FREQUENCY, TINV, POISSON and WEIBULL are not on its statistics pages; a few others could not be verified. | If they are missing, parts of Profile, Stats, Experiments, Risk, KPI, Staffing and Depot show errors. |
 | WPS Office | No public function list was found to compare with. | The workbook uses no formulas that spill and no newer functions, the two things WPS is known to lack. |
-| Claude (sheet artifact) | Does not fit: the workbook fills about 700,000 cells and the limit there is 100,000. | Use one of the apps above. |
+| Claude (sheet artifact) | Does not fit: the workbook fills about 730,000 cells and the limit there is 100,000. | Use one of the apps above. |
 
 In any app, open the **Check** sheet: it says ALL PASS, or names the first result that differs. Each of its 749 result checks compares a cell with the value worked out in Python beforehand, and 70 more check that the app computes every function the way the others do. The checks belong to the sample data: where you have typed your own, a check says "your inputs" or "skipped" and is left out of ALL PASS.
 
@@ -84,14 +84,14 @@ In any app, open the **Check** sheet: it says ALL PASS, or names the first resul
 
 - 111 functions, all of them in Excel since 2007 or earlier. The list is on the Apps sheet; the table above says where an app may lack one.
 - Left out on purpose: macros, scripts, add-ins, links to other files, named ranges, tables, LAMBDA, LET, formulas that spill, functions that change by themselves (TODAY, RAND, OFFSET, INDIRECT) and functions that some apps lack or work out differently.
-- The longest formula has 1,999 characters.
+- The longest formula has 1,999 characters. No formula names a range in which it stands itself: some apps take that for a circle.
 - Random numbers come from a small generator written in formulas, so every app shows the same runs. "Today" means the date of the newest record.
 
 ## Limits
 
 - **Text in number cells.** A number cell that receives text (such as "n/a") shows an error in the results that use it. Leave such cells empty instead.
 - **Nothing is locked.** Typing over a pale cell removes its formula. The Check sheet notices many such losses, not all of them, so keep a fresh copy of the file.
-- **2,000 records.** The Data sheet has room for 2,000 rows and ten columns in a fixed order: a date, four names, five numbers.
+- **2,000 records.** The Data sheet has room for 2,000 rows and ten columns in a fixed order: a date, four names, five numbers. A red line says when there are more. The number of different names is free: tables show the 20 names with the most revenue and add the rest up as "All others", and Ask finds those too when a question names them.
 - **Google Sheets is slow on the language model.** Its story appears 3 to 30 minutes after the import, and the work moves on only while the sheet is in use. Everything else is ready within a minute.
 - **No live web access.** Research answers from the text you paste. For the web it offers links, and three formulas you can copy into a cell yourself.
 - **From LibreOffice to Excel: save as .xlsx.** Excel (16.0.20625) can close without a message on an .ods that LibreOffice has written from this workbook. AIX.ods as it is here is freed of the cause, but saving it again in LibreOffice brings it back. Saved there as .xlsx, the workbook opens in Excel with every check passing.
@@ -102,8 +102,8 @@ In any app, open the **Check** sheet: it says ALL PASS, or names the first resul
 
 | File | Size | SHA-256 |
 | --- | --- | --- |
-| AIX.xlsx | 7.8 MB (7,770,698 bytes) | `0187396ce650bebce80a4c21be73e1729209a78b8e787ac61529cc2c88e89a2f` |
-| AIX.ods | 8.1 MB (8,108,775 bytes) | `f186e497308e9460956e6c481e1e6b361f024f3f75e7883fe1bd14af077a84e6` |
+| AIX.xlsx | 8.6 MB (8,645,458 bytes) | `209e8ddb78a3135074152ef4d315f6fb8b0a30441ce12335e31159e6ee7c4256` |
+| AIX.ods | 9.0 MB (8,993,423 bytes) | `d2950d7e6e5cfff29a8be778f75a4a6b45aae621200cb0b28652d5e96e255ec0` |
 
 The sums are also in [SHA256SUMS.txt](SHA256SUMS.txt). The dated list of changes is in [CHANGELOG.md](CHANGELOG.md).
 
