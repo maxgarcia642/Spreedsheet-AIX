@@ -92,6 +92,8 @@ In any app, open the **Check** sheet: it says ALL PASS, or names the first resul
 - **Text in number cells.** A number cell that receives text (such as "n/a") shows an error in the results that use it. Leave such cells empty instead.
 - **Nothing is locked.** Typing over a pale cell removes its formula. The Check sheet notices many such losses, not all of them, so keep a fresh copy of the file.
 - **2,000 records.** The Data sheet has room for 2,000 rows and ten columns in a fixed order: a date, four names, five numbers. A red line says when there are more. The number of different names is free: tables show the 20 names with the most revenue and add the rest up as "All others", and Ask finds those too when a question names them.
+- **Rows without a date.** A row on the Data sheet counts as a record only when it has a date. No warning says so.
+- **Search signs in names.** Spreadsheet apps read `*`, `?` and `~` in a name, and `<`, `>` or `=` at its beginning, as a search pattern. The totals of such a name can be wrong, so leave these signs out of names.
 - **Google Sheets is slow on the language model.** Its story appears 3 to 30 minutes after the import, and the work moves on only while the sheet is in use. Everything else is ready within a minute.
 - **No live web access.** Research answers from the text you paste. For the web it offers links, and three formulas you can copy into a cell yourself.
 - **From LibreOffice to Excel: save as .xlsx.** Excel (16.0.20625) can close without a message on an .ods that LibreOffice has written from this workbook. AIX.ods as it is here is freed of the cause, but saving it again in LibreOffice brings it back. Saved there as .xlsx, the workbook opens in Excel with every check passing.
